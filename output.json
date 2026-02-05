@@ -1,0 +1,17 @@
+{
+    "extractedFields": {
+        "policyNumber": "CONTACT",
+        "dateOfLoss": null,
+        "timeOfLoss": "AM",
+        "location": "POLICE OR FIRE DEPARTMENT CONTACTED",
+        "description": "(ACORD 101, Additional Remarks Schedule, may be attached if more space is required)",
+        "claimType": "injury",
+        "estimatedDamage": null
+    },
+    "missingFields": [
+        "dateOfLoss",
+        "estimatedDamage"
+    ],
+    "recommendedRoute": "Manual Review",
+    "reasoning": "One or more mandatory fields are missing."
+}
